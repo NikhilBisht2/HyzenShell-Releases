@@ -1,5 +1,7 @@
 # HyzenShell
-
+<p align="center">
+  <img src="./hyzen-lobby.webp" alt="HyzenShell Terminal Interface" width="100%">
+</p>
 Chat from your terminal on **Windows, Linux or macOS**. Invite a friend with a one-time key, meet someone who shares your interests, or open a room for a group. Sign in with GitHub to use **HyzenDev** for repository channels and shared work notes.
 
 [Download](#download) · [First chat](#first-chat) · [Commands](#commands) · [Report or block](#report-or-block) · [Troubleshooting](#troubleshooting) · [Update or uninstall](#update-or-uninstall)
