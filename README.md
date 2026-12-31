@@ -1,4 +1,5 @@
 # HyzenShell
+[![Download HyzenShell](https://img.shields.io/badge/Download-v0.0.4-2ea44f?style=for-the-badge&logo=github)](https://github.com/NikhilBisht2/HyzenShell-Releases/releases/tag/v0.0.4)
 <p align="center">
   <img src="./hyzen-lobby.webp" alt="HyzenShell Terminal Interface" width="100%">
 </p>
