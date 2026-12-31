@@ -1,0 +1,15 @@
+HyzenShell Binary License
+Copyright © 2026 Nikhil Bisht. All rights reserved.
+
+You may download, install and run the official HyzenShell client and server
+binaries free of charge. This includes using the client to chat and running
+the server to host a relay. You may keep copies for your own use.
+
+You may not modify, redistribute or reverse engineer HyzenShell except
+where applicable law permits. This license grants no rights to the
+proprietary source code. The copyright holder retains all other rights.
+
+Third-party components remain subject to their own licenses. Nothing in
+these terms limits the rights those licenses grant. The license texts and
+notices are in THIRD_PARTY_NOTICES.txt. Run either executable with
+-licenses to read the terms and notices offline.
